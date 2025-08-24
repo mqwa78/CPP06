@@ -6,7 +6,7 @@
 /*   By: mqwa <mqwa@student.42.fr>                  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/08/08 15:08:12 by mqwa              #+#    #+#             */
-/*   Updated: 2025/08/08 23:45:02 by mqwa             ###   ########.fr       */
+/*   Updated: 2025/08/24 20:19:51 by mqwa             ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,15 +15,16 @@
 
 # include <string>
 # include <iostream>
+# include <exception>
 # include <sstream>
 # include <climits>
-# include  <limits>
+# include <limits>
 # include <cfloat>
 # include <cctype>
 # include <cmath>
 # include <math.h>
 # include <iomanip>
- #include <cerrno>
+# include <cerrno>
 
 class ScalarConverter
 {
